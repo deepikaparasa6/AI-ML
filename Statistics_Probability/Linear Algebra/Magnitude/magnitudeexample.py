@@ -27,3 +27,14 @@ vector = [3,-4]
 print(l1_norm(vector))
 print(l2_norm(vector))
 print(l3_norm(vector))
+
+
+''' with numpy'''
+import numpy as np
+v = np.array([3, -4], dtype=float)
+l1 = np.linalg.norm(v, ord=1)
+l2 = np.linalg.norm(v, ord=2) # default for a 1-D vector
+linf = np.linalg.norm(v, ord=np.inf)
+print(l1) # 7.0
+print(l2) # 5.0
+print(linf) # 4.
